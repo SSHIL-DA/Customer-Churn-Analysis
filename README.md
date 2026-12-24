@@ -2,8 +2,7 @@
 
 Churn analysis on two years of transactions from a UK giftware wholesaler (UCI Online Retail II): a Python cleaning pipeline, fifteen SQL queries, and a one-page Power BI dashboard built on MySQL views.
 
-![Power BI dashboard](<img width="1119" height="631" alt="churn_analysis_dashbord" src="https://github.com/user-attachments/assets/a2b94d0b-86cc-467c-8b68-1c53aafcb76c" />
-)
+
 
 ## Headline numbers
 
