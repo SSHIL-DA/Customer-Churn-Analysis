@@ -1,0 +1,27 @@
+
+# config.yaml - settings for the Online Retail II cleaning pipeline
+
+input_file: online_retail_II.csv
+output_dir: output
+
+output_files:
+  sales: cleaned_sales.csv
+  returns: returns.csv
+  report: cleaning_report.csv
+
+required_columns:
+  - invoice
+  - stockcode
+  - description
+  - quantity
+  - invoicedate
+  - price
+  - customer_id
+  - country
+
+rules:
+  cancelled_invoice_prefix: "C"
+  product_code_pattern: '^\d{5}'
+  min_quantity: 0
+  min_price: 0
+  customer_column: customer_id
